@@ -1,0 +1,103 @@
+﻿ESAKKIRAJ S
++91 82206 93770  |  
+esakkirajraj2005@gmail.com 
+|  
+linkedin.com/in/esakkiraj05 
+|  
+github.com/Esakkiraj
+-
+05 
+|  
+esakkirajportfolio.com
+PROFILE SUMMARY
+Quality
+-
+focused Computer Science and Engineering graduate with hands
+-
+on exposure to manual testing, 
+mobile application testing, and defect management. Proficient in test case design, test execution, functional 
+testing, regression testing, smoke testing, sa
+nity testing, and bug life cycle management. 
+Experienced through 
+internship assignments in validating application workflows, identifying functional and UI defects, verifying 
+expected results, and preparing detailed bug reports with reproducible steps. Familiar with API testing using 
+Postman, mobile a
+pplication automation using Appium, and SQL fundamentals. Demonstrates strong 
+analytical thinking, attention to detail, and a structured approach to identifying software quality issues. 
+Seeking a challenging opportunity as a QA Engineer or Software Test En
+gineer to contribute to product 
+reliability, improve application quality, and strengthen expertise in software testing and automation.
+SKILLS AND STRENGTHS
+Au
+tomation Testing: 
+Appium with Java, Web Application Testing, Mobile UI Testing, Automated Test Execution
+S
+oftware Testing:
+Manual Testing, SDLC & STLC, Test Case Design, Bug Life Cycle, Functional Testing, Regression 
+Testing, Smoke Testing, Sanity Testing, Agile & Scrum fundamentals
+Programming:
+Core Java \(OOPs, basics\
+Database:
+SQL
+Tools & Platforms:
+Appium \(setup using Java\, Jira \(basic defect tracking\, Taiga \(Kanban board for bug reporting\, 
+VS Code, Git & GitHub, MS Excel
+INTERNSHIP EXPERIENCE
+QA Intern 
+-
+Vibexio Private Limited
+Aug 2026 
+Oct 2026
+Perform manual and automation testing of web and mobile applications, validating functionality, UI consistency, and 
+end
+-
+to
+-
+end workflows
+Design and execute test cases, identify defects, and document bug reports with reproducible steps and expected 
+versus actual results.
+Automate web tests using Playwrig
+ht with TypeScript and mobile application tests using Appium with Java, while 
+supporting API testing using Postman
+.
+P
+ROJECTS
+Real
+-
+Time Group Travel Tracking Application
+Developed a real
+-
+time group travel tracking application using React.js, JavaScript, Firebase, HTML, and CSS, featuring live 
+GPS tracking, SOS alerts, Firebase Authentication, responsive UI, testing, and debugging.
+Uzhavar Sandhai 
+-
+Smart Agriculture Marketplace
+Developed a smart agriculture marketplace using React.js, JavaScript, Firebase, HTML, and CSS, enabling farmer
+-
+consumer 
+connectivity with authentication, cloud database integration, responsive UI, testing, and debugging.
+CERTIFICATION & TRAINING
+Software Testing Course 
+-
+QSpiders Academy
+AI Native Meetup 
+-
+Microsoft
+Volunteer, DevFest 
+-
+Google Developer Groups
+Introduction to Natural Language Processing 
+-
+GUVI
+EDUCATION
+B
+.E. Computer Science and Engineering                                                                 TJ Institute of Technolo
+gy, Chennai/2022 
+2026
+CGPA:\(7.9/10\
+HSC \(69%\                                                                                      KSC Government Higher Secondar
+y School, Tiruppur/2020 
+2022
+SSLC \(82.2%\                                                                               Government High School, S. Periyap
+alayam, Tiruppur/2019 
+2020
