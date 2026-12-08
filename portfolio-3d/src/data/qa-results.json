@@ -1,0 +1,76 @@
+{
+  "available": true,
+  "generatedAt": "2026-12-01T12:13:51.637Z",
+  "browsers": [
+    "chromium",
+    "firefox",
+    "webkit"
+  ],
+  "status": "passed",
+  "durationMs": 133499,
+  "categories": {
+    "accessibility": {
+      "status": "passed",
+      "browsers": [
+        "chromium",
+        "firefox",
+        "webkit"
+      ],
+      "durationMs": 18196
+    },
+    "contact": {
+      "status": "passed",
+      "browsers": [
+        "chromium",
+        "firefox",
+        "webkit"
+      ],
+      "durationMs": 36070
+    },
+    "external-links": {
+      "status": "passed",
+      "browsers": [
+        "chromium",
+        "firefox",
+        "webkit"
+      ],
+      "durationMs": 8276
+    },
+    "navigation": {
+      "status": "passed",
+      "browsers": [
+        "chromium",
+        "firefox",
+        "webkit"
+      ],
+      "durationMs": 17005
+    },
+    "responsive": {
+      "status": "passed",
+      "browsers": [
+        "chromium",
+        "firefox",
+        "webkit"
+      ],
+      "durationMs": 22772
+    },
+    "resume": {
+      "status": "passed",
+      "browsers": [
+        "chromium",
+        "firefox",
+        "webkit"
+      ],
+      "durationMs": 6471
+    },
+    "smoke": {
+      "status": "passed",
+      "browsers": [
+        "chromium",
+        "firefox",
+        "webkit"
+      ],
+      "durationMs": 6549
+    }
+  }
+}
