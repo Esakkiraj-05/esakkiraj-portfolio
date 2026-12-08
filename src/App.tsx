@@ -70,7 +70,6 @@ export const App: React.FC = () => {
         onSelectTheme={handleSelectTheme}
       />
 
-      {/* Main Content Sections */}
       <main id="main-content" className="relative z-10" tabIndex={-1}>
         {/* 1. HERO SECTION */}
         <Hero
